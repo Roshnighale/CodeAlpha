@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CodeAlpha | FAQ Chatbot</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="chat-container">
+    <header>
+      <h1>💬 CodeAlpha FAQ Bot</h1>
+      <p class="subtitle">Ask me anything about the internship program</p>
+    </header>
+
+    <div id="chatWindow" class="chat-window">
+      <div class="message bot">
+        <div class="bubble">Hi! 👋 I can answer questions about the CodeAlpha internship — tasks, certificates, submissions, and more. What would you like to know?</div>
+      </div>
+    </div>
+
+    <div class="chat-input-row">
+      <input id="userInput" type="text" placeholder="Type your question..." autocomplete="off" />
+      <button id="sendBtn">Send</button>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
